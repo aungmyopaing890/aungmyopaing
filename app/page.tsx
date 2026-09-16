@@ -232,6 +232,20 @@ export default function FlutterPortfolio() {
 
   const projects = [
     {
+      title: "Indoor Object Detection",
+      description:
+        "Custom YOLOv8 real-time object detection model and training pipeline for everyday household items.",
+      longDescription:
+        "An end-to-end Machine Learning learning project focusing on the complete ML lifecycle. Curated a custom dataset of over 15,000 images covering 20 household objects. Trained a YOLOv8 Nano model on Kaggle's Dual-T4 cloud GPUs, achieving high accuracy in cluttered environments. Built an interactive Gradio Web UI for real-time testing via webcam and image uploads.",
+      techStack: ["Python", "YOLOv8", "OpenCV", "Gradio", "Kaggle"],
+      image: "/placeholder.svg?height=200&width=300",
+      images: [],
+      github: "https://github.com/aungmyopaing890/indoor_object_detection",
+      website: "https://www.kaggle.com/code/aungmyopaing/indoor-object-detection",
+      featured: true,
+    },
+
+    {
       title: "GR News",
       description:
         "Global Reporter is a news application that delivers accurate information with a wide variety of news types.",
